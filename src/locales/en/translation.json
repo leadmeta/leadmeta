@@ -4,7 +4,6 @@
         "about": "About",
         "services": "Services",
         "contact": "Contact",
-        "marketing": "Marketing Agency",
         "blog": "Blog Network",
         "cta": "Get Started",
         "language_select": "Select language",
@@ -19,13 +18,20 @@
         "terms": "Terms of Service",
         "privacy": "Privacy Policy",
         "brand_aboutkeyword": "AboutKeyword",
+        "brand_sidehustle": "Side Hustle Report",
+        "brand_koreafy": "Koreafy",
+        "brand_fundy": "Fundy",
         "rights": "All rights reserved.",
-        "slogan": "Convergence of Marketing and Data"
+        "slogan": "Convergence of Marketing and Data",
+        "company_legal": "CEO Jinwon Kang · Business Registration No. 229-21-63727 · Privacy Officer Jinwon Kang",
+        "company_addr": "(08517) 941-168, Terata Tower, 78 Digital-ro 10-gil, Geumcheon-gu, Seoul, Korea",
+        "dev": "Dev Studio",
+        "brand_tossgpt": "ToolBox"
     },
     "home": {
-        "badge": "Digital Marketing Agency",
+        "badge": "AI-Native Digital Company",
         "hero_title": "Convergence of Marketing and Data",
-        "hero_desc": "LeadMeta drives business growth in the digital world through AboutKeyword keyword analysis platform, profitable blog networks, and professional advertising & marketing services.",
+        "hero_desc": "LeadMeta drives business growth in the digital world by operating its own products — the AboutKeyword keyword analysis platform, profitable blog networks, the Side Hustle Report fact-check platform, and Koreafy, an AI Korean learning platform.",
         "cta_services": "Explore Services",
         "cta_about": "About Us",
         "stats_blogs": "Blogs Operated",
@@ -37,59 +43,423 @@
         "stats_uptime": "Service Uptime",
         "stats_uptime_desc": "24/7 non-stop service",
         "services_title": "What We Do",
-        "services_desc": "From data analysis to content operations and marketing. LeadMeta covers all areas of digital business.",
+        "services_desc": "From data analysis to content operations and AI services. LeadMeta covers all areas of digital business.",
         "service1_title": "Keyword Analysis",
         "service1_subtitle": "About Keyword",
         "service1_desc": "Establish content strategies by identifying search trends and competitive landscape through precise keyword analysis.",
         "service2_title": "Blog Network",
         "service2_subtitle": "Blog Network",
-        "service2_desc": "Professionally operating 10+ profitable blogs across e-commerce, finance, development, coding, and more.",
-        "service3_title": "Ads & Marketing",
-        "service3_subtitle": "Ads & Marketing",
-        "service3_desc": "Accelerate business growth through data-driven marketing strategies and advertising services.",
-        "service4_title": "AI Policy Fund Matching",
-        "service4_subtitle": "Fundy",
-        "service4_desc": "AI analyzes various support announcements to find the right policy funds for your business and supports smart business plan registration.",
+        "service2_desc": "Ten-plus revenue sites across finance, development and daily life, run in-house under three parent domains.",
+        "service3_title": "Side Hustle Report",
+        "service3_subtitle": "Side Hustle Report",
+        "service3_desc": "A fact-check platform that verifies YouTube side-hustle claims with real data and publishes the actual P&L of experiments we run ourselves.",
+        "service4_title": "Koreafy",
+        "service4_subtitle": "Koreafy",
+        "service4_desc": "A Korean learning platform built on 10-minute micro lessons and AI native speech — the easiest gateway to Korean for learners worldwide.",
         "services_eyebrow": "Our Services",
         "view_more": "Learn More",
         "cta_title": "Start Your Growth Today",
-        "cta_desc": "With LeadMeta, you can take your business to the next level through data-driven precision marketing strategies.",
+        "cta_desc": "With LeadMeta, take the next step with products and operating know-how proven by real data.",
         "cta_consult": "Get Free Consultation",
-        "cta_visit": "Visit AboutKeyword"
+        "cta_visit": "Visit AboutKeyword",
+        "service5_title": "AI Policy Fund Matching",
+        "service5_subtitle": "Fundy",
+        "service5_desc": "AI analyzes various support announcements to find the right policy funds for your business and supports smart business plan registration."
+    },
+    "home2": {
+        "hero": {
+            "eyebrow": "AI-native digital company",
+            "h1a": "We build it,",
+            "h1accent": "run it",
+            "h1b": "and we run it",
+            "lead": "AboutKeyword, a revenue-focused blog network, Side Hustle Report, Koreafy, Fundy and ToolBox — six services we built ourselves and still run every day.",
+            "cta1": "See our services",
+            "cta2": "About us",
+            "pill1b": "10+",
+            "pill1t": "side hustles tested",
+            "pill2b": "100%",
+            "pill2t": "experiment P&L disclosed",
+            "micro": "Founded 2024 · Seoul · No open roles"
+        },
+        "ticks": [
+            "Built and run in-house",
+            "Six live products",
+            "Global by design",
+            "Shipped and improved daily"
+        ],
+        "stats": [
+            {
+                "v": "10+",
+                "l": "Sites live"
+            },
+            {
+                "v": "6",
+                "l": "Products we run"
+            },
+            {
+                "v": "100K+",
+                "l": "Keywords analyzed"
+            },
+            {
+                "v": "24/7",
+                "l": "Uptime"
+            }
+        ],
+        "svcHead": {
+            "eyebrow": "Services",
+            "titleA": "Six services,",
+            "titleB": "all built and run by us.",
+            "sub": "Not descriptions — screens. All six below are live sites with real users right now, planned, shipped and operated in-house."
+        },
+        "svc": [
+            {
+                "tag": "Service 01 · Keyword analysis",
+                "title": "AboutKeyword",
+                "desc": "Not another search-volume tool. AI reads search intent, content angles and competition together to pick the keywords worth writing today. Every piece of our content planning starts from this data.",
+                "k1": "100K+",
+                "k1s": "keywords analyzed",
+                "k2": "Daily",
+                "k2s": "keyword refresh",
+                "link": "Open aboutkeyword.com"
+            },
+            {
+                "tag": "Service 02 · Content network",
+                "title": "Blog network",
+                "desc": "Ten-plus revenue sites across finance, development and daily life, split under three parent domains and run in-house. Keyword data picks the topic; impressions, clicks and rank feed the next plan.",
+                "k1": "10+",
+                "k1s": "Sites in operation",
+                "k2": "3",
+                "k2s": "Parent domains",
+                "link": "See the network"
+            },
+            {
+                "tag": "Service 03 · Side hustle fact-check",
+                "title": "Side Hustle Report",
+                "desc": "We collect and analyse side-hustle videos, then spend our own time and money to test them and publish the real P&L. Instead of income screenshots we post upfront cost, hours spent and actual revenue.",
+                "k1": "10+",
+                "k1s": "side hustles tested",
+                "k2": "80h+",
+                "k2s": "hours disclosed",
+                "link": "Open sidehustle.kr"
+            },
+            {
+                "tag": "Service 04 · Korean learning",
+                "title": "Koreafy",
+                "desc": "A Korean learning platform built on ten-minute micro lessons and native AI audio. A 30-second level test sets the start point, then a 100-day quest map keeps you moving one step a day.",
+                "k1": "10 min",
+                "k1s": "daily lesson",
+                "k2": "100 days",
+                "k2s": "quest map",
+                "link": "Open koreafy.net"
+            },
+            {
+                "tag": "Service 05 · Grant matching",
+                "title": "Fundy",
+                "desc": "An AI matcher that finds the right government grants in three seconds. No complicated queries — four conditions is enough. Browsing listings is free, no login required.",
+                "k1": "3 sec",
+                "k1s": "to match",
+                "k2": "6",
+                "k2s": "grant categories",
+                "link": "Open fundy.ai.kr"
+            },
+            {
+                "tag": "Service 06 · Free tool hub",
+                "title": "ToolBox",
+                "desc": "Our own hub of 100 free tools and mini games. No install, right in the browser, in Korean and English. It is the free asset that brings search traffic to everything else we build.",
+                "k1": "100+",
+                "k1s": "Free tools",
+                "k2": "10",
+                "k2s": "Theme hubs",
+                "link": "Visit tossgpt.online"
+            }
+        ],
+        "net": [
+            {
+                "b": "BLOG 01",
+                "t": "Finance",
+                "i": "Rank tracked"
+            },
+            {
+                "b": "BLOG 02",
+                "t": "Dev",
+                "i": "Rank tracked"
+            },
+            {
+                "b": "BLOG 03",
+                "t": "Life",
+                "i": "Rank tracked"
+            },
+            {
+                "b": "BLOG 04",
+                "t": "Crypto",
+                "i": "Rank tracked"
+            },
+            {
+                "b": "BLOG 05",
+                "t": "Music",
+                "i": "Rank tracked"
+            },
+            {
+                "b": "BLOG …",
+                "t": "10+",
+                "i": "Live"
+            }
+        ],
+        "how": {
+            "eyebrow": "How we work",
+            "title": "Four steps, nothing else.",
+            "sub": "Good results come from process. This is the order that stuck after building and running six services."
+        },
+        "steps": [
+            {
+                "n": "01 DEFINE",
+                "t": "Define in numbers",
+                "d": "We define the problem from keyword data and operational logs — and delete whatever we do not need to build first."
+            },
+            {
+                "n": "02 BUILD",
+                "t": "Ship in two weeks",
+                "d": "Planning, build and deploy all happen in-house. Two-week slices, no outsourcing, first logs in the same week."
+            },
+            {
+                "n": "03 OPERATE",
+                "t": "Operate daily",
+                "d": "Shipping is not the end. Traffic, conversion and churn are checked every day, and anomalies are fixed the same day."
+            },
+            {
+                "n": "04 JUDGE",
+                "t": "Judge by numbers",
+                "d": "If the numbers do not move, we stop without regret. We record what failed before we celebrate what worked."
+            }
+        ],
+        "why": {
+            "eyebrow": "Why LEADMETA",
+            "title": "Only what is actually needed.",
+            "sub": "We stripped the decoration. What is left is one fact: the people who build it are the people who run it.",
+            "items": [
+                {
+                    "t": "We build it",
+                    "d": "Planning, development and deployment stay in-house. Two-week releases, no outsourcing, and real usage logs the same week."
+                },
+                {
+                    "t": "We operate it",
+                    "d": "Launch is not the finish line. Traffic, conversion and churn are reviewed daily, and the numbers drive the next decision."
+                },
+                {
+                    "t": "We prove it in numbers",
+                    "d": "We even publish the P&L of a side hustle we spent nearly 80 hours on. What failed gets written down before what worked."
+                }
+            ]
+        },
+        "faq": {
+            "eyebrow": "FAQ",
+            "title": "Questions we get often.",
+            "sub": "No vague answers. If your question is not here, email us and we will answer it directly.",
+            "items": [
+                {
+                    "q": "How are you different from an agency?",
+                    "a": "We are not an agency. LEADMETA builds and operates six services of its own, so we only propose what we use every day."
+                },
+                {
+                    "q": "Which services do you run?",
+                    "a": "AboutKeyword, the blog network, Side Hustle Report, Koreafy, Fundy and ToolBox — six. All built in-house, all live right now."
+                },
+                {
+                    "q": "Can you run blogs for us?",
+                    "a": "We do not take on management work today. What we do share is the keyword tool and the exact operating order (plan → publish → track). We answer honestly about what is possible."
+                },
+                {
+                    "q": "Do you take development work?",
+                    "a": "Only within the scope our own tools have proven. Scope and schedule are proposed as two-week milestones, and we do not start before a quote is agreed."
+                },
+                {
+                    "q": "What do cost and timeline look like?",
+                    "a": "It depends on scope. We confirm the goal first, then quote in two-week slices. The consultation is free and there is no cost before a contract."
+                },
+                {
+                    "q": "Where should I send an inquiry?",
+                    "a": "Email contact@leadmeta.xyz and we reply within one business day. For issues inside a product, that product's own support channel is faster."
+                }
+            ]
+        },
+        "cta": {
+            "title": "Records, not promises.",
+            "sub": "Real screens and real numbers from all six services. If you are curious, one email is enough.",
+            "b1": "Browse services",
+            "b2": "Get in touch",
+            "contact": [
+                {
+                    "k": "Email",
+                    "v": "contact@leadmeta.xyz"
+                },
+                {
+                    "k": "Location",
+                    "v": "Seoul"
+                },
+                {
+                    "k": "Response",
+                    "v": "Within 1 business day"
+                },
+                {
+                    "k": "Founded",
+                    "v": "2024"
+                }
+            ]
+        }
     },
     "about": {
-        "subtitle": "About Us",
-        "title1": "LeadMeta Envisions the Perfect Roadmap",
-        "title2": "Seamlessly Connecting Businesses and Customers",
-        "desc": "LeadMeta sets new standards in digital business through precise data analysis, exceptional marketing strategies, and an unrivaled blog network.",
-        "section1_title": "Providing Overwhelming Data to Make it Happen",
-        "section1_desc": "We deliver unprecedented search trend insights to our clients through our AboutKeyword platform.",
-        "section1_cta": "Explore AboutKeyword",
-        "section2_title": "LeadMeta's Innovation Offers New Marketing Paradigms",
-        "section2_desc": "Combining performance marketing with our proprietary blog network, we drive growth that maximizes ROI.",
-        "section2_cta": "Discover Profit Optimization",
-        "section3_title": "AI Policy Fund Matching for Business Success — Fundy",
-        "section3_desc": "AI analyzes complex government support announcements, matches them to your situation, and helps you write your business plan to support solid growth.",
-        "section3_cta": "Explore Fundy",
-        "section4_title": "Committed to the Continuous Growth of Our Clients",
-        "section4_desc": "We protect and amplify our partners' businesses through transparent data reporting and strictly performance-driven operations.",
-        "section4_cta": "See Our Actions in Detail",
-        "leadership_title": "Core Values",
-        "v1_title": "Data-Driven Responsibility",
-        "v1_desc": "We deploy marketing strictly centered on statistics, never relying on intuition.",
-        "v2_title": "Innovation and Expansion",
-        "v2_desc": "We always present proactive models to counter the rapidly shifting digital logic.",
-        "v3_title": "Authentic Partnership",
-        "v3_desc": "We pursue only the mutual growth of our businesses built on transparency and mutual trust."
+        "eyebrow": "ABOUT LEADMETA",
+        "h1a": "Built with technology,",
+        "h1b": "carried by people",
+        "lead": "LeadMeta builds and runs its own products where search meets AI. Six services, planned, engineered and fixed by the same team — every day.",
+        "kpis": [
+            {
+                "v": "06",
+                "l": "Products we run"
+            },
+            {
+                "v": "10+",
+                "l": "Content sites"
+            },
+            {
+                "v": "350+",
+                "l": "Articles published"
+            },
+            {
+                "v": "3",
+                "l": "Articles a day"
+            }
+        ],
+        "intro": {
+            "eyebrow": "WHO WE ARE",
+            "title": "A small team that stays to the end",
+            "p1": "We do not hand our ideas to someone else. One team plans, designs, builds, operates and improves. That is why we are the first to know what works and what does not.",
+            "p2": "We would rather build something that keeps running than something that only sounds impressive. A page still open in three years beats a good launch deck."
+        },
+        "flow": {
+            "title": "How people pick a company today",
+            "sub": "Shown through structure, not slogans — these are the four things we optimise for.",
+            "items": [
+                {
+                    "t": "Global by default",
+                    "d": "Korean and English are designed together from day one. Not translated — born in both languages."
+                },
+                {
+                    "t": "AI-native",
+                    "d": "AI is how we work, not a feature we sell. Drafting, review and monitoring are automated by default."
+                },
+                {
+                    "t": "Technology and people",
+                    "d": "Good code nobody understands is a failure. We re-read every screen and sentence from the human side."
+                },
+                {
+                    "t": "Transparent operations",
+                    "d": "We record what we built and what we shut down. A trace outlasts a promise."
+                }
+            ],
+            "eyebrow": "HOW WE WORK"
+        },
+        "principles": {
+            "title": "Six rules we actually use",
+            "sub": "Not lines for a brochure — the checks we run before deciding anything.",
+            "items": [
+                {
+                    "t": "Build it ourselves",
+                    "d": "The people who build also operate. That keeps failures ours to fix."
+                },
+                {
+                    "t": "Start slowly, last long",
+                    "d": "We aim for products still in use in three years, not a bright launch week."
+                },
+                {
+                    "t": "Prove it with numbers",
+                    "d": "Records and metrics decide, not mood and guesswork."
+                },
+                {
+                    "t": "Try small, fix fast",
+                    "d": "We keep the gap between shipping and improving short."
+                },
+                {
+                    "t": "Protect deep work",
+                    "d": "Less time at the desk, more unbroken focus."
+                },
+                {
+                    "t": "Grow together",
+                    "d": "We look for structures where customers, partners and colleagues all stay."
+                }
+            ]
+        },
+        "work": {
+            "title": "Work-life balance is an operating model, not a perk",
+            "sub": "Results produced by overtime do not last. So we shorten the hours and shorten the decisions.",
+            "items": [
+                {
+                    "t": "Focus, then rest",
+                    "d": "Deep when we work, fully off when we rest. Repetitive work gets automated away."
+                },
+                {
+                    "t": "Fewer meetings, more records",
+                    "d": "Anything settled verbally gets asked twice. Decisions are written down so the next person can continue."
+                },
+                {
+                    "t": "Everyone stays",
+                    "d": "Contractors, partners and customers should all be able to keep working with us. Long relationships beat one-time margins."
+                }
+            ],
+            "quote": "Slow is fine, as long as it is the same direction.",
+            "quoteBy": "How LeadMeta works"
+        },
+        "direction": {
+            "title": "Three directions for the next three years",
+            "sub": "We do not chase trends. We take a seat where the ground is already moving.",
+            "items": [
+                {
+                    "t": "From search to AI",
+                    "d": "Weight is moving from Naver and Google to AI answers. Our content and products are built to work in both channels at once."
+                },
+                {
+                    "t": "From Korea to global",
+                    "d": "We started in Korean. The same codebase now extends to English, Japanese and Spanish."
+                },
+                {
+                    "t": "From tools to a platform",
+                    "d": "We connect the tools we built into a platform where individuals can run their own business."
+                }
+            ]
+        },
+        "products": {
+            "title": "What we run today",
+            "sub": "All six are built and operated in-house. Full details live on the services page.",
+            "items": [
+                "AboutKeyword",
+                "Side Hustle Report",
+                "Koreafy",
+                "Fundy",
+                "Blog Network",
+                "ToolBox"
+            ],
+            "cta": "See all services"
+        },
+        "cta": {
+            "title": "Something you want to build together?",
+            "sub": "Development and automation go through the Dev Studio. Partnerships go through the contact page.",
+            "b1": "Contact us",
+            "b2": "Dev Studio",
+            "primary": "See services"
+        },
+        "collage_badge": "10+ sites · 350+ articles",
+        "collage_chip": "3 articles every day",
+        "hq_tag": "Vision rendering · the workplace we are building toward",
+        "hq_alt": "Rendering of the LEADMETA building between the sea and the hills"
     },
     "services": {
         "subtitle": "Our Services",
         "title1": "Every Aspect of",
         "title2": "Digital Business",
-        "desc": "From keyword analysis to content operations and advertising. Experience business growth with LeadMeta's integrated services.",
+        "desc": "From keyword data to content networks and AI services — six products we build and run ourselves.",
         "s1_label": "Service 01",
         "s1_title": "AboutKeyword",
-        "s1_desc": "<strong>www.aboutkeyword.com</strong> — Identify search trends, competitive landscape, and search volume changes through precise keyword analysis. Data-driven content strategy is the key to search engine optimization.",
+        "s1_desc": "<p><strong>www.aboutkeyword.com</strong> — Not just another search-volume lookup. Our AI reads search intent, content angles and competition together to surface the keywords worth writing about <strong>right now</strong>.</p><p>Pick a country and a search engine, then start planning with picks refreshed every day. Every piece of LeadMeta content starts from this data.</p>",
         "s1_f1": "Real-time keyword trend analysis",
         "s1_f2": "Search volume & competition data",
         "s1_f3": "Keyword opportunity discovery",
@@ -105,13 +475,13 @@
         "s1_mock_opp": "Opportunity Score",
         "s2_label": "Service 02",
         "s2_title": "Blog Network",
-        "s2_desc": "We professionally operate 10+ profitable blogs across various topics including e-commerce, finance, development, and coding.",
+        "s2_desc": "Ten-plus revenue sites across e-commerce, finance, development and daily life, split four ways under three parent domains. Each site owns its topic and draws ideas from our own keyword data. After publishing we track impressions, clicks and rank, then feed it back into planning.",
         "s2_stat1": "10+",
-        "s2_stat1_label": "Blogs Operated",
-        "s2_stat2": "Diverse",
-        "s2_stat2_label": "Topic Areas",
-        "s2_stat3": "Profitable",
-        "s2_stat3_label": "Business Model",
+        "s2_stat1_label": "Sites operated",
+        "s2_stat2": "3",
+        "s2_stat2_label": "Parent domains",
+        "s2_stat3": "350+",
+        "s2_stat3_label": "Articles published",
         "blog_ecommerce": "E-commerce",
         "blog_ecommerce_desc": "Online shopping & commerce trends",
         "blog_finance": "Finance",
@@ -125,37 +495,104 @@
         "blog_marketing": "Marketing",
         "blog_marketing_desc": "Digital marketing strategies & tips",
         "s3_label": "Service 03",
-        "s3_title": "Ads & Marketing Agency",
-        "s3_desc": "We accelerate business growth through data-driven marketing strategies and advertising services. We provide optimal marketing solutions based on keyword analysis and content expertise.",
-        "s3_f1": "Search Engine Optimization (SEO)",
-        "s3_f2": "Content Marketing Strategy",
-        "s3_f3": "Performance Marketing",
-        "s3_f4": "Social Media Management",
-        "s3_bar1": "Brand Awareness",
-        "s3_bar2": "Search Traffic",
-        "s3_bar3": "Conversion Rate",
-        "s3_bar4": "ROI",
+        "s3_title": "Side Hustle Report",
+        "s3_desc": "<p><strong>sidehustle.kr</strong> — A fact-check platform that collects and analyzes YouTube side-hustle videos, then publishes the real P&amp;L and failure reasons from experiments we ran with our own time and money.</p><p>Most side-hustle content shows nothing but a screenshot of earnings. We don't stop at analysis — we run the experiment and publish the <strong>upfront cost, hours invested and actual revenue</strong> as they are.</p>",
+        "s3_f1": "Automated collection & analysis of YouTube side-hustle claims",
+        "s3_f2": "Real P&L published from our own experiments",
+        "s3_f3": "Fact-check summaries as card news",
+        "s3_f4": "Realistic reports on upfront cost and payback period",
+        "s3_cta": "Visit Side Hustle Report",
+        "s3_mock_badge": "Fact-check Card",
+        "s3_mock_title": "80 billion won from Danggeun? Really?",
+        "s3_mock_claim": "Video claim",
+        "s3_mock_claim_val": "KRW 7M / month",
+        "s3_mock_real": "Measured P&L",
+        "s3_mock_real_val": "Up to KRW 300K / month",
+        "s3_mock_score": "Overall score",
+        "s3_mock_score_val": "41 · Caution",
         "s4_label": "Service 04",
-        "s4_title": "Fundy",
-        "s4_desc": "<strong>fundy.ai.kr</strong> — Easily search and get recommendations for the right policy funds for your business. We also provide essential information needed for successful funding and business operations, such as business plan guides.",
-        "s4_f1": "Custom Policy Fund Search",
-        "s4_f2": "Intelligent Fund Matching",
-        "s4_f3": "Business Plan Insights",
-        "s4_f4": "Business Support Info",
-        "s4_cta": "Visit Fundy",
-        "s4_mock_search": "Fund Matching",
-        "s4_mock_btn": "Search",
-        "s4_mock_volume": "Available Funding",
-        "s4_mock_comp": "Competition",
-        "s4_mock_comp_val": "Low",
-        "s4_mock_trend": "Recommendation",
-        "s4_mock_trend_val": "Very High",
-        "s4_mock_opp": "Suitability"
+        "s4_title": "Koreafy",
+        "s4_desc": "<p><strong>koreafy.net</strong> — A Korean learning platform built on 10-minute micro lessons and native AI speech, taking beginners from Hangul to the Korean people actually speak in Seoul.</p><p>A 30-second level test sets your starting point, and a 100-day quest map keeps you moving a step a day. Built in English, for learners around the world.</p>",
+        "s4_f1": "10-minute micro lessons",
+        "s4_f2": "Native AI speech for pronunciation",
+        "s4_f3": "30-second level test → custom plan",
+        "s4_f4": "100-day quest map to build the habit",
+        "s4_cta": "Visit Koreafy",
+        "s4_mock_badge": "Today's Korean",
+        "s4_mock_phrase": "아이스 아메리카노 한 잔 주세요",
+        "s4_mock_roman": "a-i-seu a-me-ri-ka-no han jan ju-se-yo",
+        "s4_mock_meaning": "One iced Americano, please",
+        "s4_mock_streak": "Streak",
+        "s4_mock_streak_val": "12 days",
+        "s4_mock_level": "Level",
+        "s4_mock_level_val": "A1 → A2",
+        "s5_label": "Service 05",
+        "s5_title": "Fundy",
+        "s5_desc": "<p><strong>fundy.ai.kr</strong> — AI matching that finds the government funding your business qualifies for in about three seconds. No complicated search terms — <strong>four conditions are enough</strong>.</p><p>Startup grants, office space, vouchers, loans and guarantees, public competitions, consulting — organized by category and matched by AI, with alerts for programs about to close. Browsing announcements is free without signing in.</p>",
+        "s5_f1": "Matched in 3 seconds with 4 conditions",
+        "s5_f2": "6 categories of support programs",
+        "s5_f3": "AI-powered program recommendations",
+        "s5_f4": "Deadline alerts for closing programs",
+        "s5_cta": "Visit Fundy",
+        "s5_mock_search": "Fund Matching",
+        "s5_mock_btn": "Search",
+        "s5_mock_volume": "Available Funding",
+        "s5_mock_comp": "Competition",
+        "s5_mock_comp_val": "Low",
+        "s5_mock_trend": "Recommendation",
+        "s5_mock_trend_val": "Very High",
+        "s5_mock_opp": "Suitability",
+        "s1_f5": "Country & search-engine level analysis",
+        "s1_f6": "3 free searches on signup",
+        "s1_shot": "The live AboutKeyword homepage",
+        "s3_f5": "Overall score and caution rating per side hustle",
+        "s3_f6": "Experiment notes that include why it failed",
+        "s3_shot": "The live Side Hustle Report homepage",
+        "s3_stat1": "10+",
+        "s3_stat1_label": "Side hustles analyzed",
+        "s3_stat2": "80h",
+        "s3_stat2_label": "Hours invested",
+        "s3_stat3": "100%",
+        "s3_stat3_label": "P&L disclosed",
+        "s3_stat_note": "As of Nov 2026 · updated as experiments continue",
+        "s4_f5": "From Hangul basics to real conversation",
+        "s4_f6": "Seoul-immersion culture content",
+        "s4_shot": "The live Koreafy homepage",
+        "s5_f5": "Business plan writing guide",
+        "s5_f6": "Free browsing without login",
+        "s5_shot": "The live Fundy homepage",
+        "s2_cta": "See the blog network structure",
+        "s6_label": "TOOLBOX",
+        "s6_title": "ToolBox",
+        "s6_desc": "A hub of 100 free tools and mini games — lottery numbers, character counters, meme generators and more. No install, straight in the browser. A free asset that brings search traffic, and our own ad and partnership surface.",
+        "s6_f1": "100 tools across 10 themes",
+        "s6_f2": "Runs in the browser, no install",
+        "s6_f3": "Korean and English built in",
+        "s6_f4": "Games, personality tests, guides",
+        "s6_f5": "Free asset that earns search traffic",
+        "s6_f6": "Our own ad and partnership surface",
+        "s6_cta": "Open the tool hub",
+        "s6_shot": "tossgpt.online",
+        "s6_stat1": "100+",
+        "s6_stat1_label": "Free tools",
+        "s6_stat2": "10",
+        "s6_stat2_label": "Theme hubs",
+        "s6_stat3": "$0",
+        "s6_stat3_label": "Cost to use",
+        "s6_stat_note": "Every tool free to the public",
+        "count_link": "See all six services",
+        "cta_contact": "Contact us",
+        "stage_meta": [
+            "06|services",
+            "03|domains",
+            "10+|sites"
+        ],
+        "scroll": "Scroll"
     },
     "contact": {
         "subtitle": "Contact Us",
         "title": "Get in Touch",
-        "desc": "If you have any questions or are interested in our services, please don't hesitate to contact us. We'll get back to you promptly.",
+        "desc": "Questions about our work or services? Send us a note — we reply within 1–2 business days.",
         "email_title": "Email",
         "email_value": "contact@leadmeta.xyz",
         "web_title": "Website",
@@ -191,65 +628,290 @@
         "submitting": "Sending...",
         "error_server": "Cannot connect to the server. Please try again later.",
         "error_submit": "Failed to send.",
-        "error_generic": "An error occurred. Please try again."
-    },
-    "marketing": {
-        "badge": "Performance",
-        "title": "Performance Marketing Agency",
-        "desc": "We provide comprehensive digital marketing solutions that grow brands through the combination of data and creative.",
-        "about_title": "Marketing for Maximum ROI",
-        "about_desc1": "LeadMeta's marketing agency service is committed to thorough data-driven performance marketing. We continuously iterate on media mix, targeting, and A/B testing to achieve concrete KPIs such as revenue growth, app installs, and visitor acquisition.",
-        "about_desc2": "Our goal is not just ad impressions, but creating numbers that prove real business growth. We broadly utilize big media platforms like Google Ads, Meta, Naver, and Kakao, as well as native advertising infrastructure.",
-        "trend_title": "Digital Advertising Market Trends",
-        "trend1_title": "Hyper-Personalized Targeting & Performance Focus",
-        "trend1_desc": "Performance marketing, which precisely targets users with high purchase probability based on customer data, has become the core of the market, moving away from ads targeting unspecified masses.",
-        "trend2_title": "Value of Search Intent",
-        "trend2_desc": "Active search behavior carries very clear 'purchase intent'. Search advertising (SA) and SEO optimization remain the highest-converting channels.",
-        "trend3_title": "Third-Party Cookie-less Response",
-        "trend3_desc": "With strengthening privacy trends, the importance of first-party data and strong content marketing integration is increasing.",
-        "revenue_title": "Revenue Model",
-        "rev1_title": "Agency Fee",
-        "rev1_desc": "An official media agency commission model that is proportional to the advertising budget. This forms the most basic revenue structure.",
-        "rev2_title": "Performance Share",
-        "rev2_desc": "When target ROAS (Return on Ad Spend) is exceeded, additional incentives are distributed according to mutually agreed ratios, creating win-win synergy.",
-        "rev3_title": "Retainer Fee Consulting",
-        "rev3_desc": "Consulting fees for deriving brand positioning and core marketing strategies based on annual or monthly contracts.",
-        "strength_title": "LeadMeta's Unique Strengths",
-        "str1_title": "AboutKeyword Analysis Synergy",
-        "str1_desc": "We exclusively preempt search targets that competitors cannot find by utilizing back data from our proprietary keyword platform.",
-        "str2_title": "In-house Blog Network Integration",
-        "str2_desc": "Native content publishing and backlink strengthening are possible through 10+ high-quality specialized blogs that we directly manage.",
-        "str3_title": "Thorough Performance-Based Reporting",
-        "str3_desc": "We provide detailed reports focused on 'conversion performance' rather than simple views, through hypothesis testing (A/B Testing), cohort analysis, and LTV measurement."
+        "error_generic": "An error occurred. Please try again.",
+        "dev_title": "Software development has its own door",
+        "dev_desc": "Websites, web apps, RPA automation and long-term maintenance are handled directly by the LeadMeta Dev Studio.",
+        "dev_cta": "Visit the Dev Studio",
+        "dev_email": "dev@leadmeta.xyz",
+        "dev_items": [
+            "Websites · React/Next.js",
+            "Software automation · RPA",
+            "Stable operations · maintenance"
+        ]
     },
     "blognet": {
-        "badge": "Our Service",
-        "title": "Blog Network",
-        "desc": "We operate a data-driven blog network based on Google AdSense to build a stable and scalable revenue model.",
-        "revenue_title": "Stable Revenue Model",
-        "revenue_desc": "We generate passive income in US dollars proportional to traffic by utilizing Google AdSense as the primary revenue source.",
-        "rev_f1": "Diversification across 10+ specialized areas (e-commerce, IT, finance, business, etc.)",
-        "rev_f2": "Organic traffic acquisition foundation through search engine optimization (SEO)",
-        "rev_f3": "Maintaining high profitability relative to traffic by focusing on high-value keywords",
-        "data_title": "Data Analysis & Algorithm Pioneering",
-        "data_desc": "Beyond simple content production, we aim for systematic operation through thorough data-driven content planning and proprietary algorithms.",
-        "data_f1": "Long-tail/low-competition high-value keyword discovery using 'AboutKeyword' solution",
-        "data_f2": "Regular A/B testing for improving dwell time and bounce rate",
-        "data_f3": "Minimized research-to-writing pipeline logic combining AI and automation tools",
-        "benefits_title": "Business Benefits",
-        "ben1_title": "Low Initial Cost, High Margins",
-        "ben1_desc": "Achieve high operating margins with only hosting and optimization resources, without physical inventory or large-scale infrastructure investment.",
-        "ben2_title": "Intangible Digital Asset",
-        "ben2_desc": "Each specialized blog functions as digital real estate that generates monthly revenue and holds asset value.",
-        "ben3_title": "Advertising & Backlink Infrastructure",
-        "ben3_desc": "Our high-quality blog network can be utilized for initial backlink power-up and native advertising channels for future marketing services.",
-        "ben4_title": "Location/Time-Free Nomad Structure",
-        "ben4_desc": "A passive income pipeline where business runs 24/7/365 as long as there's an internet connection.",
-        "risks_title": "Risk Management",
-        "risk1_title": "Search Engine Algorithm Updates",
-        "risk1_desc": "To prepare for the biggest variable — Google search algorithm changes — we distribute risk across 10+ 'small-to-medium specialized blogs' instead of one 'large blog'.",
-        "risk2_title": "Policy Violation Prevention",
-        "risk2_desc": "We thoroughly exclude abusive and pirated content, producing only clean information that users actually need, blocking account suspension risk."
+        "badge": "BLOG NETWORK",
+        "h1a": "Search keeps changing,",
+        "h1b": "we build what stays",
+        "lead": "LeadMeta runs ten-plus content sites of its own. We confirm demand with keyword data, publish every day, and check the result in numbers again. Four sites under each of three parent domains, with no overlap in topic.",
+        "stats": [
+            {
+                "v": "10+",
+                "l": "Sites in operation"
+            },
+            {
+                "v": "350+",
+                "l": "Articles published"
+            },
+            {
+                "v": "290K+",
+                "l": "Search impressions (90 days)"
+            },
+            {
+                "v": "7,000+",
+                "l": "Search clicks (90 days)"
+            }
+        ],
+        "market": {
+            "eyebrow": "MARKET 2026",
+            "title": "What is happening in search",
+            "sub": "Public numbers, not gut feeling. Sources are listed at the bottom of this page.",
+            "items": [
+                {
+                    "v": "64.4%",
+                    "l": "Naver share",
+                    "d": "Naver still leads search in Korea, with Google at 28.3%. Both have to be targeted.",
+                    "src": "Internet Trend, H1 2026"
+                },
+                {
+                    "v": "20%",
+                    "l": "Of queries handled by AI Briefing",
+                    "d": "Naver AI Briefing covers about 20% of integrated search queries for roughly 30 million users. The summary answers first.",
+                    "src": "Yonhap, Apr 2026"
+                },
+                {
+                    "v": "₩11.5T",
+                    "l": "Korea digital ad market",
+                    "d": "64% of all ad spend has moved to digital. That is why search traffic is worth more.",
+                    "src": "2026 ad spend estimate"
+                }
+            ]
+        },
+        "shift": {
+            "eyebrow": "OUR RESPONSE",
+            "title": "What we changed",
+            "sub": "Instead of chasing visitors, we build a structure that does not disappear.",
+            "items": [
+                {
+                    "n": "01",
+                    "t": "Target search and AI together",
+                    "d": "What people read and what AI quotes are different. Question, evidence, table and summary are designed as one. 40% of our articles carry a table."
+                },
+                {
+                    "n": "02",
+                    "t": "Spread across platforms",
+                    "d": "One platform means one policy change can erase everything. We split the risk across three parent domains and ten-plus sites."
+                },
+                {
+                    "n": "03",
+                    "t": "Make publishing a system",
+                    "d": "We do not start from a blank page each time. Topic, draft, review, publish and indexing run as a pipeline."
+                }
+            ]
+        },
+        "assets": {
+            "eyebrow": "WHAT WE OWN",
+            "title": "What we actually have",
+            "sub": "Only what we can verify. Overstating kills the next contract.",
+            "items": [
+                {
+                    "t": "3 parent domains · 10+ sites",
+                    "d": "Four each under metafinance9, metacode9 and metacity9 — money, technology, daily life."
+                },
+                {
+                    "t": "350+ published articles",
+                    "d": "about 9,500 characters on average, 40% with tables, outlines written for search intent."
+                },
+                {
+                    "t": "A free tool asset",
+                    "d": "100 free tools (ToolBox) bring search traffic, which flows into our content and products."
+                },
+                {
+                    "t": "Our own publishing system",
+                    "d": "BlogHub manages ten-plus sites from one screen. Publishing, review and indexing checks are automated."
+                }
+            ]
+        },
+        "network": {
+            "eyebrow": "THE NETWORK",
+            "title": "10+ sites, three axes",
+            "sub": "Separated by topic so we do not meet the same reader three times.",
+            "groups": [
+                {
+                    "name": "metafinance9.com",
+                    "note": "Money and assets",
+                    "sites": [
+                        {
+                            "n": "Meta Finance9",
+                            "t": "Stock charts · indicators · markets"
+                        },
+                        {
+                            "n": "BLACK BULL",
+                            "t": "Personal finance · tax · pension"
+                        },
+                        {
+                            "n": "Seoul Pot",
+                            "t": "Credit repair · debt · legal"
+                        },
+                        {
+                            "n": "Kimp",
+                            "t": "Crypto · Bitcoin · Web3"
+                        }
+                    ]
+                },
+                {
+                    "name": "metacode9.com",
+                    "note": "Work and technology",
+                    "sites": [
+                        {
+                            "n": "META CODE 9",
+                            "t": "Programming · Windows tips"
+                        },
+                        {
+                            "n": "Good Code",
+                            "t": "AI news · generative AI · IT trends"
+                        },
+                        {
+                            "n": "Job news",
+                            "t": "Startups · government grants"
+                        },
+                        {
+                            "n": "Good School",
+                            "t": "YouTube · editing · social monetisation"
+                        }
+                    ]
+                },
+                {
+                    "name": "metacity9.com",
+                    "note": "Life and operating",
+                    "sites": [
+                        {
+                            "n": "Metacity9",
+                            "t": "Blogging · WordPress"
+                        },
+                        {
+                            "n": "Metacity workwith",
+                            "t": "Overseas shopping · living · travel"
+                        },
+                        {
+                            "n": "News GOGO",
+                            "t": "E-commerce · smart store · sellers"
+                        },
+                        {
+                            "n": "Music Start",
+                            "t": "Music · instruments · audio gear"
+                        }
+                    ]
+                }
+            ]
+        },
+        "ops": {
+            "eyebrow": "HOW IT RUNS",
+            "title": "How one article ships",
+            "sub": "People decide. Repetition is automated.",
+            "steps": [
+                {
+                    "n": "01",
+                    "t": "Confirm demand",
+                    "d": "Keyword data and search intent decide what to make. What should not exist is deleted here."
+                },
+                {
+                    "n": "02",
+                    "t": "Design the structure",
+                    "d": "An outline that answers the question, with evidence up front. Tables and summaries are built in from the start."
+                },
+                {
+                    "n": "03",
+                    "t": "Draft and review",
+                    "d": "AI drafts, a person checks facts and sentences. The two stages are never mixed."
+                },
+                {
+                    "n": "04",
+                    "t": "Publish and index",
+                    "d": "Indexing is checked after publishing. If it fails, we find the cause and fix it."
+                },
+                {
+                    "n": "05",
+                    "t": "Record and improve",
+                    "d": "Impressions, clicks and rank are recorded and fed into the next topic."
+                }
+            ]
+        },
+        "honest": {
+            "eyebrow": "WHAT WE ARE FIXING",
+            "title": "Where we are weak right now",
+            "sub": "Only writing about wins is advertising, not trust.",
+            "items": [
+                {
+                    "k": "~2%",
+                    "t": "Our click-through rate is low",
+                    "d": "290,000+ impressions produced around 7,000 clicks in 90 days. Titles and opening paragraphs are being rewritten."
+                },
+                {
+                    "k": "117K",
+                    "t": "Impressions concentrate on one domain",
+                    "d": "metacode9 carries about 40% of all impressions. Indexing and topics on the other sites are being reinforced."
+                },
+                {
+                    "k": "31%",
+                    "t": "URL slugs are still being cleaned up",
+                    "d": "Only 31% use clean English slugs. We are converting the rest for search and sharing."
+                }
+            ]
+        },
+        "revenue": {
+            "eyebrow": "HOW IT EARNS",
+            "title": "Revenue structure",
+            "sub": "Three ways traffic becomes revenue.",
+            "items": [
+                {
+                    "t": "Search advertising",
+                    "tag": "ADS",
+                    "d": "AdSense and AdPost revenue from search traffic."
+                },
+                {
+                    "t": "Partnerships and branded",
+                    "tag": "PARTNER",
+                    "d": "Product features, affiliate links, brand collaborations."
+                },
+                {
+                    "t": "Traffic into our products",
+                    "tag": "PRODUCT",
+                    "d": "Conversions from the network into LeadMeta services."
+                }
+            ]
+        },
+        "risk": {
+            "eyebrow": "RISKS WE PLAN FOR",
+            "title": "Risks we prepare for",
+            "sub": "A plan that assumes only good days is not a plan.",
+            "items": [
+                {
+                    "t": "Algorithm shifts",
+                    "d": "Impressions really can halve overnight. Splitting sites means we never lose all of it."
+                },
+                {
+                    "t": "Answer-first search",
+                    "d": "When AI answers first, clicks fall. We grow both quotable content and tool-driven visits."
+                },
+                {
+                    "t": "Operating capacity",
+                    "d": "One person cannot run ten-plus sites by hand. Templates and automation remove the repetition."
+                }
+            ]
+        },
+        "partner": {
+            "eyebrow": "WORK WITH US",
+            "title": "What we can do together",
+            "sub": "Each site has its own topic and audience. Tell us which site you have in mind and we will reply to match.",
+            "items": [
+                "Branded content",
+                "Product reviews and trials",
+                "Affiliate links and co-planning"
+            ],
+            "cta": "Talk about a partnership"
+        },
+        "sources": "Sources: Internet Trend (H1 2026, as reported) · Yonhap (3 Apr 2026) on Naver AI Briefing · 2026 Korean ad spend estimate · LeadMeta operating records (Google Search Console, 31 May – 28 Aug 2026)"
     },
     "terms": {
         "subtitle": "Legal",

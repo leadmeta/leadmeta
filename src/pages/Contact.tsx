@@ -371,6 +371,47 @@ export default function Contact() {
                     </div>
                 </div>
             </section>
+
+            {/* 소프트웨어 개발 창구 — 메뉴 대신 문의 페이지에서만 안내 */}
+            <section className="pb-24">
+                <div className="max-w-7xl mx-auto px-6 lg:px-8">
+                    <div className="rounded-3xl bg-slate-900 text-white p-8 lg:p-12 grid lg:grid-cols-[1.25fr_1fr] gap-10 items-center">
+                        <div>
+                            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">DEV STUDIO</span>
+                            <h2 className="text-2xl md:text-3xl font-bold mt-3 mb-4 leading-snug">{t('contact.dev_title')}</h2>
+                            <p className="text-white/70 leading-relaxed mb-7 max-w-xl">{t('contact.dev_desc')}</p>
+                            <div className="flex flex-wrap items-center gap-4">
+                                <a
+                                    href="https://dev.leadmeta.xyz"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-slate-900 text-sm font-semibold hover:bg-white/90 transition-colors"
+                                >
+                                    {t('contact.dev_cta')}
+                                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 12h14M13 6l6 6-6 6" />
+                                    </svg>
+                                </a>
+                                <a href="mailto:dev@leadmeta.xyz" className="text-sm text-white/70 hover:text-white underline underline-offset-4">
+                                    {t('contact.dev_email')}
+                                </a>
+                            </div>
+                        </div>
+                        <ul className="space-y-3">
+                            {(t('contact.dev_items', { returnObjects: true }) as unknown as string[]).map((item) => (
+                                <li key={item} className="flex items-center gap-3 text-sm text-white/80">
+                                    <span className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
+                                        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
+                                        </svg>
+                                    </span>
+                                    {item}
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+            </section>
         </>
     )
 }

@@ -1,132 +1,283 @@
 import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router-dom'
+import '../styles/landing.css'
+import '../styles/brand.css'
+
+type Item = { t: string; d: string }
+type Market = { v: string; l: string; d: string; src: string }
+type Step = { n: string; t: string; d: string }
+type Group = { name: string; note: string; sites: { n: string; t: string }[] }
+
+const Arrow = () => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+)
+
+const Check = () => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round">
+        <path d="M4 12.5l5.2 5.2L20 6.5" />
+    </svg>
+)
+
+const AssetIcon = ({ i }: { i: number }) => {
+    const paths = [
+        'M4 7h16M4 12h16M4 17h10',
+        'M12 6v12M7 9v6M17 9v6',
+        'M4 18V9m5 9V5m5 13v-7m5 7V8',
+        'M4 8l8-4 8 4-8 4-8-4zm0 4l8 4 8-4M4 16l8 4 8-4',
+    ]
+    return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round">
+            <path d={paths[i % paths.length]} />
+        </svg>
+    )
+}
+
 
 export default function BlogNetwork() {
     const { t } = useTranslation()
+    const arr = <T,>(key: string) => t(key, { returnObjects: true }) as unknown as T[]
+
+    const stats = arr<{ v: string; l: string }>('blognet.stats')
+    const market = arr<Market>('blognet.market.items')
+    const shift = arr<Step>('blognet.shift.items')
+    const assets = arr<Item>('blognet.assets.items')
+    const groups = arr<Group>('blognet.network.groups')
+    const steps = arr<Step>('blognet.ops.steps')
+    const honest = arr<{ k: string; t: string; d: string }>('blognet.honest.items')
+    const revenue = arr<{ t: string; tag: string; d: string }>('blognet.revenue.items')
+    const risk = arr<Item>('blognet.risk.items')
+    const partnerItems = arr<string>('blognet.partner.items')
 
     return (
-        <div className="pt-32 pb-24 relative overflow-hidden bg-slate-50">
-            {/* Background Effects */}
-            <div className="absolute inset-0 pointer-events-none">
-                <img
-                    src="/image/abstract_blue_bg_2.webp"
-                    alt=""
-                    className="absolute inset-0 w-full h-full object-cover opacity-[0.2]"
-                />
-                <div className="absolute inset-0 bg-gradient-to-b from-white/30 via-white/70 to-slate-50/90" />
-                <div className="absolute top-1/4 -right-40 w-[800px] h-[800px] bg-brand-500/10 rounded-full blur-[120px]" />
-                <div className="absolute bottom-0 -left-40 w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-[100px]" />
-            </div>
-
-            <div className="relative max-w-7xl mx-auto px-6 lg:px-8 z-10">
-                {/* Header */}
-                <div className="text-center max-w-5xl mx-auto mb-20 animate-fade-in-up">
-                    <span className="text-brand-600 font-semibold text-sm uppercase tracking-widest bg-brand-50 px-4 py-2 rounded-full border border-brand-200 inline-block">{t('blognet.badge')}</span>
-                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-slate-900 mt-8 mb-8 leading-[1.15] tracking-tight">
-                        {t('blognet.title')}
-                    </h1>
-                    <p className="text-slate-600 text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
-                        {t('blognet.desc')}
-                    </p>
-                </div>
-
-                {/* Main Content Grid */}
-                <div className="grid lg:grid-cols-2 gap-8 mb-16">
-                    {/* Revenue Model */}
-                    <div className="glass-card p-8 lg:p-10 group hover:-translate-y-1 transition-transform duration-300 border border-slate-200">
-                        <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-100 to-green-50 flex items-center justify-center mb-6 shadow-sm border border-emerald-200">
-                            <svg className="w-8 h-8 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                            </svg>
+        <div className="landing">
+            {/* ── 히어로: 결론(숫자)부터 ──
+                다른 페이지와 달리 '읽기'가 아니라 '확인'부터 시작한다. */}
+            <section className="bn-desk">
+                <div className="wrap">
+                    <div className="bn-desk-top">
+                        <div>
+                            <span className="bn-kicker">{t('blognet.badge')}</span>
+                            <h1>
+                                {t('blognet.h1a')}
+                                <br />
+                                <span className="accent">{t('blognet.h1b')}</span>
+                            </h1>
                         </div>
-                        <h3 className="text-2xl font-bold text-slate-900 mb-4">{t('blognet.revenue_title')}</h3>
-                        <p className="text-slate-600 mb-6 leading-relaxed">
-                            {t('blognet.revenue_desc')}
-                        </p>
-                        <ul className="space-y-3">
-                            {[t('blognet.rev_f1'), t('blognet.rev_f2'), t('blognet.rev_f3')].map((item, i) => (
-                                <li key={i} className="flex items-start gap-3 text-slate-700">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 flex-shrink-0" />
-                                    {item}
-                                </li>
-                            ))}
-                        </ul>
+                        <p className="bn-desk-lead">{t('blognet.lead')}</p>
                     </div>
 
-                    {/* Data & Algorithm */}
-                    <div className="glass-card p-8 lg:p-10 group hover:-translate-y-1 transition-transform duration-300 border border-slate-200">
-                        <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-100 to-sky-50 flex items-center justify-center mb-6 shadow-sm border border-blue-200">
-                            <svg className="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                            </svg>
-                        </div>
-                        <h3 className="text-2xl font-bold text-slate-900 mb-4">{t('blognet.data_title')}</h3>
-                        <p className="text-slate-600 mb-6 leading-relaxed">
-                            {t('blognet.data_desc')}
-                        </p>
-                        <ul className="space-y-3">
-                            {[t('blognet.data_f1'), t('blognet.data_f2'), t('blognet.data_f3')].map((item, i) => (
-                                <li key={i} className="flex items-start gap-3 text-slate-700">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2 flex-shrink-0" />
-                                    {item}
-                                </li>
-                            ))}
-                        </ul>
+                    <div className="bn-tally">
+                        {stats.map((s) => (
+                            <div key={s.l}>
+                                <b>{s.v}</b>
+                                <span>{s.l}</span>
+                            </div>
+                        ))}
+                    </div>
+
+                </div>
+            </section>
+
+            {/* ── 시장 ── */}
+            <section className="b-sec">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.market.eyebrow')}</span>
+                        <h2>{t('blognet.market.title')}</h2>
+                        <p className="sub">{t('blognet.market.sub')}</p>
+                    </div>
+                    <div className="bn-market">
+                        {market.map((m) => (
+                            <div key={m.l}>
+                                <b>{m.v}</b>
+                                <span className="lbl">{m.l}</span>
+                                <p>{m.d}</p>
+                                <span className="src">{m.src}</span>
+                            </div>
+                        ))}
                     </div>
                 </div>
+            </section>
 
-                <div className="grid lg:grid-cols-3 gap-8">
-                    {/* Benefits */}
-                    <div className="glass-card p-8 lg:col-span-2 border border-slate-200">
-                        <div className="flex items-center gap-4 mb-6">
-                            <div className="w-12 h-12 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center p-2.5 overflow-hidden">
-                                <img src="/image/rocket_icon.webp" alt="" className="w-full h-full object-contain drop-shadow" />
-                            </div>
-                            <h3 className="text-xl font-bold text-slate-900">{t('blognet.benefits_title')}</h3>
-                        </div>
-                        <div className="grid sm:grid-cols-2 gap-6">
-                            <div>
-                                <h4 className="text-brand-600 font-medium mb-2">{t('blognet.ben1_title')}</h4>
-                                <p className="text-slate-600 sm:text-sm">{t('blognet.ben1_desc')}</p>
-                            </div>
-                            <div>
-                                <h4 className="text-brand-600 font-medium mb-2">{t('blognet.ben2_title')}</h4>
-                                <p className="text-slate-600 sm:text-sm">{t('blognet.ben2_desc')}</p>
-                            </div>
-                            <div>
-                                <h4 className="text-brand-600 font-medium mb-2">{t('blognet.ben3_title')}</h4>
-                                <p className="text-slate-600 sm:text-sm">{t('blognet.ben3_desc')}</p>
-                            </div>
-                            <div>
-                                <h4 className="text-brand-600 font-medium mb-2">{t('blognet.ben4_title')}</h4>
-                                <p className="text-slate-600 sm:text-sm">{t('blognet.ben4_desc')}</p>
-                            </div>
-                        </div>
+            {/* ── 대응 ── */}
+            <section className="b-sec tint">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.shift.eyebrow')}</span>
+                        <h2>{t('blognet.shift.title')}</h2>
+                        <p className="sub">{t('blognet.shift.sub')}</p>
                     </div>
-
-                    {/* Risks */}
-                    <div className="glass-card p-8 bg-gradient-to-br from-red-50 to-transparent border border-red-100">
-                        <div className="flex items-center gap-4 mb-6">
-                            <div className="w-12 h-12 rounded-xl bg-red-100 border border-red-200 flex items-center justify-center text-red-500">
-                                <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-                                </svg>
+                    <div className="bn-shift">
+                        {shift.map((s) => (
+                            <div key={s.n}>
+                                <span className="n">{s.n}</span>
+                                <h3>{s.t}</h3>
+                                <p>{s.d}</p>
                             </div>
-                            <h3 className="text-xl font-bold text-slate-900">{t('blognet.risks_title')}</h3>
-                        </div>
-                        <ul className="space-y-4">
-                            <li>
-                                <h4 className="text-slate-800 font-medium mb-1 text-sm">{t('blognet.risk1_title')}</h4>
-                                <p className="text-slate-600 text-sm">{t('blognet.risk1_desc')}</p>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 자산 ── */}
+            <section className="b-sec">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.assets.eyebrow')}</span>
+                        <h2>{t('blognet.assets.title')}</h2>
+                        <p className="sub">{t('blognet.assets.sub')}</p>
+                    </div>
+                    <div className="bn-assets">
+                        {assets.map((a, i) => (
+                            <div key={a.t}>
+                                <span className="ic">
+                                    <AssetIcon i={i} />
+                                </span>
+                                <div>
+                                    <h3>{a.t}</h3>
+                                    <p>{a.d}</p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 네트워크 3축 ── */}
+            <section className="b-sec tint">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.network.eyebrow')}</span>
+                        <h2>{t('blognet.network.title')}</h2>
+                        <p className="sub">{t('blognet.network.sub')}</p>
+                    </div>
+                    <div className="bn-grid">
+                        {groups.map((g) => (
+                            <div className="bn-col" key={g.name}>
+                                <header>
+                                    <b>{g.name}</b>
+                                    <span>{g.note}</span>
+                                </header>
+                                <ul>
+                                    {g.sites.map((s) => (
+                                        <li key={s.n}>
+                                            <b>{s.n}</b>
+                                            <span>{s.t}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 운영 5단계 ── */}
+            <section className="b-sec">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.ops.eyebrow')}</span>
+                        <h2>{t('blognet.ops.title')}</h2>
+                        <p className="sub">{t('blognet.ops.sub')}</p>
+                    </div>
+                    <div className="bn-ops">
+                        {steps.map((s) => (
+                            <div key={s.n}>
+                                <span className="dot" />
+                                <span className="n">{s.n}</span>
+                                <h3>{s.t}</h3>
+                                <p>{s.d}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 약점(고치는 중) ── */}
+            <section className="b-sec" style={{ background: '#FFFBF7', borderTop: '1px solid var(--line)', borderBottom: '1px solid var(--line)' }}>
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.honest.eyebrow')}</span>
+                        <h2>{t('blognet.honest.title')}</h2>
+                        <p className="sub">{t('blognet.honest.sub')}</p>
+                    </div>
+                    <div className="bn-honest">
+                        {honest.map((h) => (
+                            <div key={h.t}>
+                                <span className="flag">FIXING</span>
+                                <div className="k">{h.k}</div>
+                                <h3>{h.t}</h3>
+                                <p>{h.d}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 수익 구조 ── */}
+            <section className="b-sec">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.revenue.eyebrow')}</span>
+                        <h2>{t('blognet.revenue.title')}</h2>
+                        <p className="sub">{t('blognet.revenue.sub')}</p>
+                    </div>
+                    <div className="bn-rev">
+                        {revenue.map((r) => (
+                            <div key={r.t}>
+                                <span className="tag">{r.tag}</span>
+                                <h3>{r.t}</h3>
+                                <p>{r.d}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 위험 ── */}
+            <section className="b-sec tint">
+                <div className="wrap">
+                    <div className="b-head">
+                        <span className="b-eyebrow">{t('blognet.risk.eyebrow')}</span>
+                        <h2>{t('blognet.risk.title')}</h2>
+                        <p className="sub">{t('blognet.risk.sub')}</p>
+                    </div>
+                    <div className="bn-risk">
+                        {risk.map((r) => (
+                            <div key={r.t}>
+                                <h3>{r.t}</h3>
+                                <p>{r.d}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── 협업 ── */}
+            <section className="bn-partner">
+                <div className="wrap">
+                    <div>
+                        <span className="b-eyebrow on-dark">{t('blognet.partner.eyebrow')}</span>
+                        <h2>{t('blognet.partner.title')}</h2>
+                        <p className="sub">{t('blognet.partner.sub')}</p>
+                        <Link to="/contact" className="btn dark">
+                            {t('blognet.partner.cta')}
+                            <Arrow />
+                        </Link>
+                        <p className="bn-src">{t('blognet.sources')}</p>
+                    </div>
+                    <ul>
+                        {partnerItems.map((p) => (
+                            <li key={p}>
+                                <Check />
+                                {p}
                             </li>
-                            <div className="w-full h-px bg-slate-200" />
-                            <li>
-                                <h4 className="text-slate-800 font-medium mb-1 text-sm">{t('blognet.risk2_title')}</h4>
-                                <p className="text-slate-600 text-sm">{t('blognet.risk2_desc')}</p>
-                            </li>
-                        </ul>
-                    </div>
+                        ))}
+                    </ul>
                 </div>
-            </div>
+            </section>
         </div>
     )
 }

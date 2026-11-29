@@ -23,4 +23,11 @@ i18n
     },
   });
 
+// 검색·스크린리더가 언어를 알 수 있도록 <html lang> 동기화
+const syncHtmlLang = (lng: string) => {
+  document.documentElement.lang = lng.split('-')[0];
+};
+syncHtmlLang(i18n.language);
+i18n.on('languageChanged', syncHtmlLang);
+
 export default i18n;

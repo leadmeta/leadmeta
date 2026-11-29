@@ -41,6 +41,9 @@ body {
   font-family: 'Inter', 'GMarketSans', system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   letter-spacing: -0.01em;
+  /* 한글은 단어 중간에서 끊기지 않게, 영문·URL은 넘칠 때만 끊기게 */
+  word-break: keep-all;
+  overflow-wrap: break-word;
   background-color: #f8fafc;
   /* Cool white */
   background-image:
@@ -177,4 +180,26 @@ p {
 .section-divider {
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.3), transparent);
+}
+
+/* ── 한국어 줄바꿈 ──
+   기본값은 단어 중간에서도 끊겨('시간 내' / '에') 어색해진다.
+   한국어 문서에서는 단어 단위로만 끊고, 긴 영문/URL은 예외로 허용. */
+:lang(ko) h1,
+:lang(ko) h2,
+:lang(ko) h3,
+:lang(ko) h4,
+:lang(ko) p,
+:lang(ko) li,
+:lang(ko) blockquote,
+:lang(ko) label,
+:lang(ko) button {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+:lang(ko) h1,
+:lang(ko) h2,
+:lang(ko) h3 {
+    text-wrap: balance;
 }

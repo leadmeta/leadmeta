@@ -1,0 +1,380 @@
+/* LEADMETA 글로벌 내비 — stepgrab-dna 시안 헤더를 React 로 이관 (전 페이지 공통) */
+.lm-nav {
+    --lm-ink: #111827;
+    --lm-muted: #6B7280;
+    --lm-line: rgba(0, 0, 0, .07);
+    --lm-accent: #E8622F;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 60;
+    background: rgba(255, 255, 255, .93);
+    -webkit-backdrop-filter: saturate(150%) blur(16px);
+    backdrop-filter: saturate(150%) blur(16px);
+    border-bottom: 1px solid var(--lm-line);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.lm-nav-in {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.lm-brand {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.lm-brand img {
+    height: 34px;
+    width: auto;
+    display: block;
+    transition: opacity .2s ease;
+}
+
+.lm-brand:hover img {
+    opacity: .78;
+}
+
+.lm-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-left: 22px;
+}
+
+.lm-links a {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--lm-ink);
+    opacity: .66;
+    padding: 6px 0;
+    position: relative;
+    transition: opacity .18s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.lm-links a:hover {
+    opacity: 1;
+}
+
+.lm-links a.on {
+    opacity: 1;
+    color: var(--lm-accent);
+}
+
+.lm-right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lm-lang {
+    position: relative;
+}
+
+.lm-lang-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 34px;
+    padding: 0 11px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, .1);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--lm-ink);
+    cursor: pointer;
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.lm-lang-btn:hover {
+    border-color: rgba(0, 0, 0, .2);
+}
+
+.lm-lang-btn svg.globe {
+    width: 15px;
+    height: 15px;
+    color: var(--lm-muted);
+}
+
+.lm-lang-btn svg.chev {
+    width: 11px;
+    height: 11px;
+    color: var(--lm-muted);
+    transition: transform .18s ease;
+}
+
+.lm-lang-btn[aria-expanded="true"] svg.chev {
+    transform: rotate(180deg);
+}
+
+.lm-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 138px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, .09);
+    border-radius: 12px;
+    box-shadow: 0 18px 40px -18px rgba(15, 23, 42, .35);
+    overflow: hidden;
+    padding: 4px;
+    z-index: 5;
+}
+
+.lm-menu button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    text-align: left;
+    padding: 8px 10px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #374151;
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.lm-menu button:hover {
+    background: #F3F4F6;
+}
+
+.lm-menu button.on {
+    color: var(--lm-accent);
+    font-weight: 700;
+}
+
+.lm-burger {
+    display: none;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, .1);
+    border-radius: 9px;
+    color: var(--lm-ink);
+    cursor: pointer;
+}
+
+.lm-burger svg {
+    width: 18px;
+    height: 18px;
+}
+
+.lm-drawer {
+    display: none;
+    border-top: 1px solid var(--lm-line);
+    background: #fff;
+    padding: 10px 24px 18px;
+}
+
+.lm-drawer.open {
+    display: block;
+}
+
+.lm-drawer a {
+    display: block;
+    padding: 11px 2px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--lm-ink);
+    opacity: .78;
+    text-decoration: none;
+    border-bottom: 1px solid var(--lm-line);
+}
+
+.lm-drawer a.on {
+    opacity: 1;
+    color: var(--lm-accent);
+}
+
+.lm-drawer .row {
+    display: flex;
+    gap: 8px;
+    padding-top: 14px;
+}
+
+.lm-drawer .row button {
+    flex: 1;
+    height: 40px;
+    border-radius: 9px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    background: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    cursor: pointer;
+}
+
+.lm-drawer .row button.on {
+    border-color: var(--lm-accent);
+    color: var(--lm-accent);
+    background: #FFF3ED;
+}
+
+@media (max-width: 860px) {
+    .lm-nav-in {
+        height: 60px;
+        gap: 12px;
+        padding: 0 18px;
+    }
+
+    .lm-links {
+        display: none;
+    }
+
+    .lm-burger {
+        display: flex;
+    }
+
+    .lm-brand img {
+        height: 28px;
+    }
+
+    .lm-lang-btn {
+        height: 32px;
+        padding: 0 9px;
+        font-size: 12.5px;
+    }
+}
+
+/* ── 글로벌 푸터 ───────────────────────────────── */
+.lm-foot {
+    background: #fff;
+    border-top: 1px solid rgba(0, 0, 0, .07);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
+    letter-spacing: -0.01em;
+    color: #374151;
+}
+
+.lm-foot-in {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 64px 24px 40px;
+}
+
+.lm-foot-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+    gap: 48px;
+}
+
+.lm-foot-brand img {
+    height: 30px;
+    width: auto;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.lm-foot-desc {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6B7280;
+    max-width: 340px;
+    margin: 0;
+}
+
+.lm-foot h4 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #9CA3AF;
+    margin: 0 0 16px;
+}
+
+.lm-foot ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.lm-foot ul a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4B5563;
+    text-decoration: none;
+    transition: color .18s ease;
+}
+
+.lm-foot ul a:hover {
+    color: #E8622F;
+}
+
+.lm-foot ul a svg {
+    width: 11px;
+    height: 11px;
+    opacity: .5;
+}
+
+.lm-foot-legal {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, .07);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+}
+
+.lm-foot-legal p {
+    margin: 0;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #9CA3AF;
+}
+
+.lm-foot-bot {
+    margin-top: 18px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(0, 0, 0, .07);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.lm-foot-bot p {
+    margin: 0;
+    font-size: 12.5px;
+    color: #9CA3AF;
+}
+
+@media (max-width: 860px) {
+    .lm-foot-in {
+        padding: 44px 18px 32px;
+    }
+
+    .lm-foot-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 24px;
+    }
+
+    .lm-foot-desc {
+        max-width: none;
+    }
+}
+
+/* /services 는 검은 모션 화면 위에 내비게이션이 얹힌다 */

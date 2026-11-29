@@ -1,0 +1,601 @@
+/* ─────────────────────────────────────────────────────────────
+   LEADMETA brand module — About / Blog Network
+   .landing 스코프 토큰(--ink, --accent, --line…)을 그대로 사용한다.
+   이미지 없이도 "모션그래픽" 느낌이 나도록 그라디언트·블러·마퀴·라인으로 구성.
+   ───────────────────────────────────────────────────────────── */
+
+/* ══════════ 공통 ══════════ */
+.landing .b-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent);
+}
+.landing .b-eyebrow::before {
+    content: ""; width: 18px; height: 1px; background: currentColor; opacity: .55;
+}
+.landing .b-eyebrow.on-dark { color: var(--accent-soft); }
+
+.landing .b-sec { padding: 104px 0; }
+.landing .b-sec.tint { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.landing .b-head { max-width: 680px; }
+.landing .b-head h2 { margin: 16px 0 0; }
+.landing .b-head .sub { margin-top: 16px; font-size: 17px; line-height: 1.65; color: var(--body); }
+
+/* ══════════ About · 히어로 ══════════ */
+.landing .b-hero {
+    position: relative; overflow: hidden; isolation: isolate;
+    background: #FFFCFA; color: var(--ink);
+    padding: 132px 0 0;
+    border-bottom: 1px solid var(--line);
+}
+.landing .b-hero .wrap { position: relative; z-index: 2; padding-bottom: 84px; }
+.landing .b-hero h1 {
+    color: var(--ink); margin: 22px 0 0; max-width: 15ch;
+    font-size: clamp(42px, 6.4vw, 86px); line-height: 1.02; letter-spacing: -.045em;
+}
+.landing .b-hero h1 em { font-style: normal; color: var(--accent); }
+.landing .b-hero .b-lede {
+    margin-top: 26px; max-width: 560px;
+    font-size: clamp(16px, 1.6vw, 19px); line-height: 1.7; color: var(--body);
+}
+.landing .b-hero .b-hero-cta { display: flex; gap: 22px; align-items: center; margin-top: 34px; flex-wrap: wrap; }
+.landing .b-hero .btn.dark { background: var(--ink); color: #fff; }
+.landing .b-hero .link-u { color: var(--ink2); }
+
+/* 부드러운 빛 번짐 — 필터/애니메이션 없이 그라디언트만 사용(렌더 비용 0에 가깝게) */
+.landing .b-orb {
+    position: absolute; border-radius: 50%;
+    z-index: 0; pointer-events: none;
+}
+.landing .b-orb.o1 { width: 760px; height: 760px; top: -300px; right: -180px;
+    background: radial-gradient(closest-side, rgba(255,178,146,.62), rgba(255,178,146,0)); }
+.landing .b-orb.o2 { width: 560px; height: 560px; bottom: -260px; left: -180px;
+    background: radial-gradient(closest-side, rgba(198,210,255,.75), rgba(198,210,255,0)); }
+.landing .b-orb.o3 { width: 440px; height: 440px; top: 26%; left: 52%;
+    background: radial-gradient(closest-side, rgba(255,224,158,.6), rgba(255,224,158,0)); }
+
+/* KPI */
+.landing .b-kpis {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    margin-top: 68px; border-top: 1px solid var(--line2);
+}
+.landing .b-kpis > div { padding: 26px 26px 0 0; }
+.landing .b-kpis > div + div { padding-left: 26px; border-left: 1px solid var(--line2); }
+.landing .b-kpis b {
+    display: block; font-size: clamp(30px, 3.4vw, 44px); font-weight: 800;
+    letter-spacing: -.05em; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums;
+}
+.landing .b-kpis span { display: block; margin-top: 10px; font-size: 13px; color: var(--muted); letter-spacing: -.01em; }
+
+/* ══════════ About · 소개(텍스트 + 비주얼 콜라주) ══════════ */
+.landing .b-intro { display: grid; grid-template-columns: minmax(0,1.02fr) minmax(0,.98fr); gap: 76px; align-items: center; }
+.landing .b-intro h2 { margin-top: 16px; }
+.landing .b-intro p { margin-top: 18px; font-size: 16.5px; line-height: 1.75; color: var(--body); }
+.landing .b-intro p.strong { color: var(--ink2); font-weight: 600; font-size: 17.5px; }
+
+.landing .b-collage { position: relative; min-height: 480px; }
+.landing .b-collage .panel {
+    position: absolute; inset: 0 34px 34px 0; border-radius: 26px;
+    background:
+        radial-gradient(120% 90% at 0% 0%, #FFE3D5 0%, rgba(255,255,255,0) 58%),
+        radial-gradient(110% 90% at 100% 100%, #DEE6FF 0%, rgba(255,255,255,0) 62%),
+        linear-gradient(135deg, #FFF8F4 0%, #F4F6FB 100%);
+    border: 1px solid var(--line2); overflow: hidden;
+}
+.landing .b-collage .panel::after {
+    content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(0,0,0,.04) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0,0,0,.04) 1px, transparent 1px);
+    background-size: 36px 36px;
+    -webkit-mask-image: radial-gradient(80% 70% at 50% 40%, #000, transparent 78%);
+    mask-image: radial-gradient(80% 70% at 50% 40%, #000, transparent 78%);
+}
+.landing .b-collage .badge {
+    position: absolute; z-index: 4; top: 22px; left: 22px;
+    padding: 8px 13px; border-radius: 999px; background: rgba(255,255,255,.9); color: var(--ink2);
+    font-size: 11.5px; font-weight: 700; letter-spacing: .02em;
+    border: 1px solid var(--line2); backdrop-filter: saturate(1.2) blur(4px);
+}
+.landing .b-collage .shot-a,
+.landing .b-collage .shot-b {
+    position: absolute; z-index: 3; background: #fff; border: 1px solid var(--line2);
+    border-radius: 12px; overflow: hidden; box-shadow: 0 26px 60px -28px rgba(15,23,42,.42);
+}
+.landing .b-collage .shot-a { right: 0; bottom: 22px; width: 66%; transform: rotate(-2deg); }
+.landing .b-collage .shot-b { left: 0; top: 74px; width: 52%; transform: rotate(2.4deg); }
+.landing .b-collage img { display: block; width: 100%; height: auto; }
+.landing .b-collage .chip {
+    position: absolute; z-index: 5; right: 18px; top: 34%;
+    display: flex; align-items: center; gap: 10px;
+    padding: 12px 16px 12px 13px; border-radius: 14px; background: #111; color: #fff;
+    box-shadow: 0 18px 40px -18px rgba(0,0,0,.55);
+}
+.landing .b-collage .chip b { font-size: 22px; font-weight: 800; letter-spacing: -.04em; }
+.landing .b-collage .chip span { font-size: 11px; line-height: 1.25; color: rgba(255,255,255,.62); max-width: 8ch; }
+
+/* ══════════ About · 기준 4 ══════════ */
+.landing .b-flow { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: 56px; border-top: 1px solid var(--line2); }
+.landing .b-flow > div { padding: 28px 40px 30px 0; border-bottom: 1px solid var(--line2); }
+.landing .b-flow > div:nth-child(even) { padding-left: 40px; border-left: 1px solid var(--line2); }
+.landing .b-flow .n {
+    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .12em;
+    color: var(--accent); margin-bottom: 14px;
+}
+.landing .b-flow h3 { font-size: 21px; }
+.landing .b-flow p { margin-top: 10px; font-size: 15px; line-height: 1.7; color: #4B5563; max-width: 46ch; }
+
+/* ══════════ About · 원칙 6 ══════════ */
+.landing .b-principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 52px; }
+.landing .b-principles > div {
+    position: relative; padding: 30px 26px 32px; border-radius: 18px;
+    background: #fff; border: 1px solid var(--line2);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.landing .b-principles > div:hover { transform: translateY(-3px); box-shadow: 0 22px 44px -28px rgba(15,23,42,.4); border-color: color-mix(in srgb, var(--accent) 30%, transparent); }
+.landing .b-principles .num {
+    font-size: 12px; font-weight: 800; letter-spacing: .1em; color: var(--accent);
+    display: block; margin-bottom: 18px;
+}
+.landing .b-principles h3 { font-size: 18px; }
+.landing .b-principles p { margin-top: 9px; font-size: 14.5px; line-height: 1.66; color: #4B5563; }
+
+/* ══════════ About · 인용 밴드 ══════════ */
+.landing .b-quoteband {
+    position: relative; overflow: hidden; background: #0B0C0E; color: #fff; padding: 96px 0;
+}
+.landing .b-quoteband::before {
+    content: ""; position: absolute; width: 720px; height: 720px; right: -220px; top: -300px;
+    background: radial-gradient(circle, rgba(255,122,69,.30), transparent 66%);
+}
+.landing .b-quoteband .wrap { position: relative; z-index: 1; }
+.landing .b-quoteband .qmark { font-size: 64px; line-height: .6; color: var(--accent); font-weight: 800; }
+.landing .b-quoteband blockquote {
+    margin: 16px 0 0; max-width: 21ch;
+    font-size: clamp(30px, 4.4vw, 56px); font-weight: 800; letter-spacing: -.045em; line-height: 1.12; color: #fff;
+}
+.landing .b-quoteband .by { margin-top: 26px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.45); }
+
+/* 워라밸 3항목 */
+.landing .b-work { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 50px; }
+.landing .b-work > div { border-top: 2px solid var(--ink); padding-top: 20px; }
+.landing .b-work h3 { font-size: 18px; }
+.landing .b-work p { margin-top: 9px; font-size: 14.5px; line-height: 1.7; color: #4B5563; }
+
+/* ══════════ About · 방향 3 ══════════ */
+.landing .b-direction { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 52px; }
+.landing .b-direction > div {
+    padding: 30px 26px; border-radius: 18px; background: var(--surface);
+    border: 1px solid var(--line);
+}
+.landing .b-direction .arrow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
+.landing .b-direction .arrow span { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: .1em; }
+.landing .b-direction .arrow svg { width: 18px; height: 18px; color: var(--accent); }
+.landing .b-direction h3 { font-size: 19px; }
+.landing .b-direction p { margin-top: 10px; font-size: 14.5px; line-height: 1.7; color: #4B5563; }
+
+/* ══════════ About · 서비스 스트립 ══════════ */
+.landing .b-logos {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 44px;
+}
+.landing .b-logos a {
+    display: flex; flex-direction: column; gap: 6px; padding: 20px 18px;
+    border-radius: 14px; border: 1px solid var(--line2); background: #fff;
+    transition: border-color .18s ease, transform .18s ease;
+}
+.landing .b-logos a:hover { border-color: var(--ink); transform: translateY(-2px); }
+.landing .b-logos b { font-size: 14.5px; color: var(--ink); letter-spacing: -.02em; }
+.landing .b-logos span { font-size: 11.5px; color: var(--muted); letter-spacing: .02em; }
+
+/* ══════════ Blog Network · 히어로 ══════════ */
+.landing .bn-hero {
+    position: relative; overflow: hidden; padding: 148px 0 76px;
+    background: linear-gradient(180deg, #FFF8F5 0%, #FFFFFF 62%);
+    border-bottom: 1px solid var(--line);
+}
+.landing .bn-hero::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: linear-gradient(rgba(0,0,0,.045) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0,0,0,.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(70% 60% at 50% 0%, #000, transparent 75%);
+    mask-image: radial-gradient(70% 60% at 50% 0%, #000, transparent 75%);
+}
+.landing .bn-hero::after {
+    content: ""; position: absolute; width: 560px; height: 560px; right: -160px; top: -180px;
+    background: radial-gradient(circle, rgba(232,98,47,.22), transparent 65%);
+}
+.landing .bn-hero .wrap { position: relative; z-index: 1; }
+.landing .bn-hero h1 { margin: 20px 0 0; max-width: 18ch; }
+.landing .bn-hero .b-lede { margin-top: 24px; max-width: 660px; font-size: 17.5px; line-height: 1.72; color: var(--body); }
+.landing .bn-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+    margin-top: 56px; background: #fff; border: 1px solid var(--line2); border-radius: 18px; overflow: hidden;
+}
+.landing .bn-stats > div { padding: 24px 26px; }
+.landing .bn-stats > div + div { border-left: 1px solid var(--line2); }
+.landing .bn-stats b { display: block; font-size: clamp(26px, 3vw, 36px); font-weight: 800; letter-spacing: -.05em; color: var(--ink); line-height: 1.05; font-variant-numeric: tabular-nums; }
+.landing .bn-stats span { display: block; margin-top: 7px; font-size: 12.5px; color: var(--muted); }
+
+/* ══════════ 시장 카드 ══════════ */
+.landing .bn-market { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 52px; }
+.landing .bn-market > div {
+    padding: 30px 28px 26px; border-radius: 18px; background: #fff;
+    border: 1px solid var(--line2); display: flex; flex-direction: column;
+}
+.landing .bn-market b { font-size: clamp(34px, 4vw, 46px); font-weight: 800; letter-spacing: -.055em; color: var(--ink); line-height: 1; font-variant-numeric: tabular-nums; }
+.landing .bn-market .lbl { margin-top: 8px; font-size: 14px; font-weight: 700; color: var(--ink2); }
+.landing .bn-market p { margin-top: 12px; font-size: 14.5px; line-height: 1.68; color: #4B5563; flex: 1; }
+.landing .bn-market .src { margin-top: 18px; font-size: 11.5px; color: var(--muted); }
+
+/* ══════════ 대응 3 ══════════ */
+.landing .bn-shift { margin-top: 46px; border-top: 1px solid var(--line2); }
+.landing .bn-shift > div {
+    display: grid; grid-template-columns: 84px minmax(0, 1fr) minmax(0, 1.05fr); gap: 28px;
+    padding: 30px 0; border-bottom: 1px solid var(--line2); align-items: start;
+}
+.landing .bn-shift .n { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: var(--accent); padding-top: 5px; }
+.landing .bn-shift h3 { font-size: 20px; }
+.landing .bn-shift p { font-size: 15px; line-height: 1.7; color: #4B5563; }
+
+/* ══════════ 자산 4 ══════════ */
+.landing .bn-assets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 50px; }
+.landing .bn-assets > div {
+    display: flex; gap: 22px; padding: 28px 26px; border-radius: 18px;
+    background: #fff; border: 1px solid var(--line2);
+}
+.landing .bn-assets .ic {
+    width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px;
+    background: color-mix(in srgb, var(--accent) 12%, #fff); color: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+}
+.landing .bn-assets .ic svg { width: 21px; height: 21px; }
+.landing .bn-assets h3 { font-size: 16.5px; }
+.landing .bn-assets p { margin-top: 7px; font-size: 14px; line-height: 1.66; color: #4B5563; }
+.landing .bn-assets small { display: block; margin-top: 12px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ══════════ 네트워크 3축 ══════════ */
+.landing .bn-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 50px; }
+.landing .bn-col { border: 1px solid var(--line2); border-radius: 18px; overflow: hidden; background: #fff; }
+.landing .bn-col header { padding: 22px 22px 18px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.landing .bn-col header b { display: block; font-size: 15px; color: var(--ink); letter-spacing: -.02em; }
+.landing .bn-col header span { display: block; margin-top: 4px; font-size: 12px; color: var(--muted); }
+.landing .bn-col ul { margin: 0; padding: 10px 22px 16px; list-style: none; }
+.landing .bn-col li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.landing .bn-col li:last-child { border-bottom: 0; }
+.landing .bn-col li b { display: block; font-size: 14px; font-weight: 700; color: var(--ink2); }
+.landing .bn-col li span { display: block; margin-top: 2px; font-size: 12.5px; color: var(--muted); }
+
+/* ══════════ 운영 5단계 ══════════ */
+.landing .bn-ops { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin-top: 54px; }
+.landing .bn-ops > div { position: relative; padding: 0 20px 0 0; }
+.landing .bn-ops > div::before {
+    content: ""; position: absolute; top: 15px; left: 0; right: 20px; height: 1px; background: var(--line2);
+}
+.landing .bn-ops .dot {
+    position: relative; z-index: 1; display: block; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); margin-bottom: 22px; box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 14%, #fff);
+}
+.landing .bn-ops .n { font-size: 11.5px; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
+.landing .bn-ops h3 { margin-top: 6px; font-size: 16px; }
+.landing .bn-ops p { margin-top: 8px; font-size: 13.5px; line-height: 1.65; color: #4B5563; }
+
+/* ══════════ 약점(고치는 중) ══════════ */
+.landing .bn-honest { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
+.landing .bn-honest > div {
+    padding: 28px 26px; border-radius: 18px;
+    background: linear-gradient(180deg, #FFF8ED 0%, #FFFDF9 100%);
+    border: 1px solid color-mix(in srgb, var(--accent) 24%, #fff);
+}
+.landing .bn-honest .k { font-size: 30px; font-weight: 800; letter-spacing: -.045em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.landing .bn-honest h3 { margin-top: 10px; font-size: 16px; }
+.landing .bn-honest p { margin-top: 8px; font-size: 14px; line-height: 1.66; color: #57534E; }
+.landing .bn-honest .flag {
+    display: inline-block; margin-bottom: 14px; padding: 3px 9px; border-radius: 999px;
+    background: rgba(232,98,47,.12); color: var(--accent-ink); font-size: 10.5px; font-weight: 700; letter-spacing: .08em;
+}
+
+/* ══════════ 수익·위험 ══════════ */
+.landing .bn-rev { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
+.landing .bn-rev > div { padding: 26px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.landing .bn-rev .tag { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: var(--accent); margin-bottom: 14px; }
+.landing .bn-rev h3 { font-size: 16.5px; }
+.landing .bn-rev p { margin-top: 8px; font-size: 14px; line-height: 1.66; color: #4B5563; }
+
+.landing .bn-risk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 46px; }
+.landing .bn-risk > div { border-top: 2px solid var(--ink); padding-top: 18px; }
+.landing .bn-risk h3 { font-size: 17px; }
+.landing .bn-risk p { margin-top: 8px; font-size: 14px; line-height: 1.7; color: #4B5563; }
+
+/* ══════════ 협업 밴드 ══════════ */
+.landing .bn-partner {
+    position: relative; overflow: hidden; background: #0B0C0E; color: #fff; padding: 84px 0;
+}
+.landing .bn-partner::before {
+    content: ""; position: absolute; width: 640px; height: 640px; left: -180px; bottom: -360px;
+    background: radial-gradient(circle, rgba(232,98,47,.38), transparent 64%);
+}
+.landing .bn-partner .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
+.landing .bn-partner h2 { color: #fff; margin-top: 16px; }
+.landing .bn-partner .sub { margin-top: 14px; color: rgba(255,255,255,.6); font-size: 16px; line-height: 1.7; max-width: 52ch; }
+.landing .bn-partner ul { margin: 0; padding: 0; list-style: none; }
+.landing .bn-partner li {
+    display: flex; align-items: center; gap: 12px; padding: 16px 0;
+    border-bottom: 1px solid rgba(255,255,255,.12); font-size: 15px; color: rgba(255,255,255,.85);
+}
+.landing .bn-partner li svg { width: 16px; height: 16px; color: var(--accent); flex-shrink: 0; }
+.landing .bn-partner .btn.dark { background: #fff; color: #0B0B0C; margin-top: 28px; }
+
+.landing .bn-src { margin-top: 34px; font-size: 12px; line-height: 1.7; color: var(--muted); max-width: 88ch; }
+.landing .bn-partner .bn-src { color: rgba(255,255,255,.4); max-width: 56ch; margin-top: 26px; }
+.landing .bn-partner .btn.dark svg { width: 17px; height: 17px; }
+
+/* ══════════ 반응형 ══════════ */
+@media (max-width: 1000px) {
+    .landing .b-intro { grid-template-columns: 1fr; gap: 48px; }
+    .landing .b-collage { min-height: 400px; }
+    .landing .b-principles { grid-template-columns: repeat(2, 1fr); }
+    .landing .b-work, .landing .b-direction, .landing .bn-market, .landing .bn-grid,
+    .landing .bn-risk, .landing .bn-rev, .landing .bn-honest { grid-template-columns: 1fr; }
+    .landing .b-logos { grid-template-columns: repeat(3, 1fr); }
+    .landing .bn-stats { grid-template-columns: repeat(2, 1fr); }
+    .landing .bn-stats > div:nth-child(3) { border-left: 0; border-top: 1px solid var(--line2); }
+    .landing .bn-stats > div:nth-child(4) { border-top: 1px solid var(--line2); }
+    .landing .bn-ops { grid-template-columns: repeat(2, 1fr); gap: 28px 0; }
+    .landing .bn-ops > div::before { display: none; }
+    .landing .bn-shift > div { grid-template-columns: 56px 1fr; }
+    .landing .bn-shift p { grid-column: 2; }
+    .landing .bn-partner .wrap { grid-template-columns: 1fr; gap: 36px; }
+    .landing .bn-assets { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+    .landing .b-hero { padding: 128px 0 64px; }
+    .landing .b-sec { padding: 72px 0; }
+    .landing .b-kpis { grid-template-columns: repeat(2, 1fr); margin-top: 52px; }
+    .landing .b-kpis > div:nth-child(3) { border-left: 0; border-top: 1px solid rgba(255,255,255,.14); }
+    .landing .b-kpis > div:nth-child(4) { border-top: 1px solid rgba(255,255,255,.14); }
+    .landing .b-flow { grid-template-columns: 1fr; }
+    .landing .b-flow > div:nth-child(even) { padding-left: 0; border-left: 0; }
+    .landing .b-principles { grid-template-columns: 1fr; }
+    .landing .b-logos { grid-template-columns: repeat(2, 1fr); }
+    .landing .b-collage { min-height: 300px; }
+    .landing .b-collage .shot-b { display: none; }
+    .landing .b-collage .shot-a { width: 86%; }
+    .landing .b-collage .chip { display: none; }
+    .landing .b-collage .panel { inset: 0 0 24px 0; }
+    .landing .bn-hero { padding: 124px 0 56px; }
+    .landing .bn-stats { grid-template-columns: 1fr; }
+    .landing .bn-stats > div + div { border-left: 0; border-top: 1px solid var(--line2); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .landing .b-orb { animation: none; }
+}
+
+
+/* ══════════ About · 회사 이미지 히어로 ══════════
+   사진(공간) + 철학(텍스트)의 2분할. 서비스의 검은 모션 화면,
+   블로그의 흰 숫자판과 확실히 다른 '따뜻한 에디토리얼' 결. */
+.landing .ab-hq {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: calc(100vh - 64px);
+    padding: 92px clamp(24px, 4vw, 64px);
+    background: #efede7;
+    color: #131418;
+    border-bottom: 1px solid rgba(16,17,20,.08);
+    isolation: isolate;
+}
+/* 사진은 화면 폭 전체로 넓게 쓴다. */
+.landing .ab-hq-media {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: #efede7;
+}
+.landing .ab-hq-media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 56% 50%;
+}
+/* 예전에는 사진과 글자 사이를 가로지르는 페이드가 있었다(번짐).
+   지금은 그라디언트를 지우고, 글자를 종이 카드로 얹어 경계를 또렷하게 나눈다. */
+.landing .ab-hq-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: none;
+}
+.landing .ab-hq-tag {
+    position: absolute;
+    left: clamp(20px, 3vw, 40px);
+    bottom: clamp(20px, 3vw, 36px);
+    z-index: 2;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.94);
+    box-shadow: 0 2px 12px rgba(16,17,20,.16);
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #33343a;
+}
+.landing .ab-hq-panel {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: min(560px, 46vw);
+    margin-left: auto;
+    padding: clamp(34px, 3.2vw, 52px) clamp(26px, 2.8vw, 44px);
+    background: #faf8f4;
+    border: 1px solid rgba(16,17,20,.1);
+    box-shadow: 0 40px 90px -50px rgba(16,17,20,.55);
+}
+.landing .ab-hq-panel h1 {
+    margin: 18px 0 0;
+    font-size: clamp(30px, 2.9vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -.04em;
+    color: #131418;
+}
+.landing .ab-hq-panel h1 em { font-style: normal; color: #d2531f; }
+.landing .ab-hq-panel .b-lede {
+    margin-top: 20px;
+    max-width: 470px;
+    font-size: 16px;
+    line-height: 1.74;
+    color: #4c4d54;
+}
+.landing .ab-hq-panel .b-hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+    margin-top: 30px;
+}
+.landing .ab-hq-panel .btn.dark:hover { background: #e8622f; border-color: #e8622f; color: #fff; }
+.landing .ab-hq-panel .link-u { color: #131418; text-decoration-color: rgba(19,20,24,.3); }
+.landing .ab-kpis {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 40px;
+    border-top: 1px solid rgba(16,17,20,.2);
+}
+.landing .ab-kpis div {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(16,17,20,.12);
+}
+.landing .ab-kpis b {
+    display: block;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -.03em;
+    font-variant-numeric: tabular-nums;
+    color: #131418;
+}
+.landing .ab-kpis span {
+    display: block;
+    margin-top: 4px;
+    font-size: 11.5px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: rgba(19,20,24,.46);
+}
+/* 모바일은 지금 모습(사진 위, 글자 아래)을 그대로 둔다. */
+@media (max-width: 900px) {
+    .landing .ab-hq {
+        display: grid;
+        grid-template-columns: 1fr;
+        min-height: 0;
+        padding: 0;
+        background: #faf8f4;
+    }
+    .landing .ab-hq-media { position: relative; inset: auto; height: 44vh; }
+    .landing .ab-hq-media::after { background: linear-gradient(180deg, rgba(250,248,244,0) 68%, #faf8f4 100%); }
+    .landing .ab-hq-panel {
+        width: auto;
+        margin: 0;
+        padding: 48px 24px 56px;
+        border: 0;
+        box-shadow: none;
+        background: transparent;
+    }
+    .landing .ab-hq-panel h1 { font-size: clamp(32px, 8.4vw, 44px); }
+    .landing .ab-kpis { margin-top: 34px; }
+    .landing .ab-kpis b { font-size: 30px; }
+}
+
+
+/* ══════════ Blog Network · 숫자판(데이터 시트) ══════════
+   히어로 → KPI → 12개 사이트 표가 한 화면에 이어지도록.
+   카드 대신 괘선과 숫자만 쓰는 '신문·리포트' 결. */
+.landing .bn-desk {
+    padding: 132px 0 56px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+}
+.landing .bn-desk-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+    gap: 48px;
+    align-items: end;
+}
+.landing .bn-kicker {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+.landing .bn-desk h1 {
+    margin: 16px 0 0;
+    font-size: clamp(38px, 5vw, 66px);
+    line-height: 1.02;
+    letter-spacing: -.045em;
+    color: var(--ink);
+}
+.landing .bn-desk h1 .accent { color: var(--accent); }
+.landing .bn-desk-lead {
+    font-size: 16.5px;
+    line-height: 1.72;
+    color: var(--body);
+    padding-bottom: 8px;
+}
+.landing .bn-tally {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 44px;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+.landing .bn-tally div {
+    padding: 20px 18px 18px;
+    border-right: 1px solid var(--line);
+}
+.landing .bn-tally div:last-child { border-right: 0; }
+.landing .bn-tally b {
+    display: block;
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 800;
+    letter-spacing: -.035em;
+    font-variant-numeric: tabular-nums;
+}
+.landing .bn-tally span {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--body);
+}
+@media (max-width: 900px) {
+    .landing .bn-desk { padding-top: 112px; }
+    .landing .bn-desk-top { grid-template-columns: 1fr; gap: 18px; }
+    .landing .bn-tally { grid-template-columns: repeat(2, 1fr); margin-top: 32px; }
+    .landing .bn-tally div:nth-child(2) { border-right: 0; }
+    .landing .bn-tally div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+}
+
+/* 한글은 단어 중간에서 끊기지 않게 (제목은 줄 길이도 고르게) */
+.landing h1,
+.landing h2,
+.landing h3,
+.landing h4,
+.landing p,
+.landing li,
+.landing blockquote {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+.landing h1,
+.landing h2,
+.landing h3,
+.landing h4 {
+    text-wrap: balance;
+}
