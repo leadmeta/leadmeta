@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 크롤링 정책 안내: https://leadmeta.xyz
+Sitemap: https://leadmeta.xyz/sitemap.xml

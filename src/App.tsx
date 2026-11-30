@@ -9,10 +9,12 @@ import Terms from './pages/Terms'
 import Privacy from './pages/Privacy'
 import BlogNetwork from './pages/BlogNetwork'
 import ScrollToTop from './components/ScrollToTop'
+import SeoHead from './components/SeoHead'
 
 function App() {
     return (
         <div className="min-h-screen flex flex-col">
+            <SeoHead />
             <ScrollToTop />
             <Navbar />
             <main className="flex-1">

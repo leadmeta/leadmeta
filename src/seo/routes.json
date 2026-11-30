@@ -1,0 +1,12 @@
+{
+    "siteUrl": "https://leadmeta.xyz",
+    "routes": [
+        { "key": "home", "path": "/", "priority": "1.0", "changefreq": "weekly" },
+        { "key": "about", "path": "/about", "priority": "0.8", "changefreq": "monthly" },
+        { "key": "services", "path": "/services", "priority": "0.9", "changefreq": "monthly" },
+        { "key": "blogNetwork", "path": "/services/blog-network", "priority": "0.8", "changefreq": "weekly" },
+        { "key": "contact", "path": "/contact", "priority": "0.6", "changefreq": "yearly" },
+        { "key": "terms", "path": "/terms", "priority": "0.3", "changefreq": "yearly" },
+        { "key": "privacy", "path": "/privacy", "priority": "0.3", "changefreq": "yearly" }
+    ]
+}

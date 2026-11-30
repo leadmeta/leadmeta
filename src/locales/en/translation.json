@@ -992,5 +992,35 @@
         "a7_contact_val": "Customer inquiry section on the website",
         "effective_date": "Announcement Date: February 24, 2026",
         "enforce_date": "Effective Date: February 24, 2026"
+    },
+    "seo": {
+        "home": {
+            "title": "LeadMeta — Where Marketing Meets Data",
+            "desc": "LeadMeta is an AI-native digital company that builds and runs its own products: AboutKeyword, profitable blog networks, SideQuest, and Koreafy."
+        },
+        "about": {
+            "title": "About | LeadMeta",
+            "desc": "A company that plans, builds and maintains six products where search meets AI — every single day."
+        },
+        "services": {
+            "title": "Services | Every Aspect of Digital Business — LeadMeta",
+            "desc": "From keyword analytics to content networks and AI services — the products we build and run ourselves, in one place."
+        },
+        "blogNetwork": {
+            "title": "Blog Network | LeadMeta",
+            "desc": "LeadMeta runs ten-plus content sites of its own: demand confirmed with keyword data, published daily, and checked again in numbers."
+        },
+        "contact": {
+            "title": "Contact | LeadMeta",
+            "desc": "Questions about our work or services? Send us a note and we reply within 1–2 business days."
+        },
+        "terms": {
+            "title": "Terms of Service | LeadMeta",
+            "desc": "The terms that apply to using the LeadMeta website and services."
+        },
+        "privacy": {
+            "title": "Privacy Policy | LeadMeta",
+            "desc": "What personal data LeadMeta collects, why we process it, how long we keep it, and the rights you hold."
+        }
     }
 }
