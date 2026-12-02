@@ -3,7 +3,9 @@
 /about/ / 200
 /services / 200
 /services/ / 200
-/services/* / 200
+/services/blog-network / 200
+/services/blog-network/ / 200
+/services/marketing-agency / 200
 /contact / 200
 /contact/ / 200
 /terms / 200
